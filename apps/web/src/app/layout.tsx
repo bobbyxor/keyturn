@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <ul>
                 <li><a href={config.addressUrl(config.keyturnAddress)} target="_blank" rel="noreferrer">Keyturn contract ↗</a></li>
                 <li><a href={config.addressUrl(config.receiptAddress)} target="_blank" rel="noreferrer">Receipt contract ↗</a></li>
-                <li><a href="https://github.com/Edcode-bot/keyturn" target="_blank" rel="noreferrer">Source on GitHub ↗</a></li>
+                <li><a href="https://github.com/bobbyxor/keyturn" target="_blank" rel="noreferrer">Source on GitHub ↗</a></li>
                 <li><a href={config.links.faucet} target="_blank" rel="noreferrer">Testnet faucet ↗</a></li>
               </ul>
             </div>

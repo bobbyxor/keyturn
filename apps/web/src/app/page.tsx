@@ -214,7 +214,7 @@ export default function Home() {
               <Link className="btn" href="/sell">
                 List a file
               </Link>
-              <a className="btn ghost" href="https://github.com/Edcode-bot/keyturn" target="_blank" rel="noreferrer">
+              <a className="btn ghost" href="https://github.com/bobbyxor/keyturn" target="_blank" rel="noreferrer">
                 Read the source ↗
               </a>
             </div>
